@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Espera - Distribuciones en Revisión | SlapDistro</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Verdana, Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            margin: 0;
+            padding: 15px;
+        }
+
+        a {
+            color: #000000;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        a:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            border: 2px solid #000000;
+        }
+
+        header {
+            border-bottom: 2px solid #000000;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand-area {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .logo-wrapper {
+            width: 240px;
+            height: 110px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .brand-logo {
+            width: 390px;
+            height: auto;
+            max-width: none;
+            display: block;
+        }
+
+        .brand-tagline {
+            margin: 0;
+            font-size: 12px;
+            max-width: 320px;
+            line-height: 1.4;
+        }
+
+        .founder-info {
+            text-align: right;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        nav {
+            border-bottom: 2px solid #000000;
+            padding: 8px 20px;
+            background-color: #ffffff;
+        }
+
+        nav a {
+            margin-right: 12px;
+            text-decoration: none;
+            padding: 4px 10px;
+            border: 1px solid #000000;
+            display: inline-block;
+            margin-bottom: 4px;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .box {
+            border: 1px solid #000000;
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+
+        .box-title {
+            border-bottom: 1px solid #000000;
+            padding-bottom: 6px;
+            margin: 0 0 12px 0;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #000000;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        th {
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        ul {
+            margin: 8px 0 14px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 8px;
+            margin-right: 10px;
+            padding: 8px 14px;
+            border: 2px solid #000000;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        footer {
+            border-top: 2px solid #000000;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .founder-info {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Cabecera -->
+    <header>
+        <div class="brand-area">
+            <a href="index.html" class="logo-wrapper" style="background: none;">
+                <img src="9397.webp" alt="SlapDistro - De estrelaxOS" class="brand-logo">
+            </a>
+            <p class="brand-tagline">
+                Directorio, noticias y ranking de distribuciones Linux y sistemas independientes.
+            </p>
+        </div>
+        <div class="founder-info">
+            <strong>Fundador:</strong> Bernard Silva<br>
+            <strong>Proyecto Principal:</strong> estrelaxOS
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="estrelaxos.html">Ficha: estrelaxOS</a>
+        <a href="listadeespera.html">Lista de Espera</a>
+        <a href="mailto:estrelaxossupport@https://gmail.com">Enviar Distro</a>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="content">
+
+        <!-- Caja 1: Cómo funciona y requisitos -->
+        <div class="box">
+            <h2 class="box-title">Lista de Espera de SlapDistro</h2>
+            <p>Al igual que en DistroWatch, todas las distribuciones Linux o sistemas operativos nuevos enviados a <strong>SlapDistro</strong> ingresan primero a esta <strong>Lista de Espera</strong> mientras son revisados y probados por el equipo de soporte.</p>
+            
+            <p><strong>Requisitos para enviar tu distribución:</strong></p>
+            <ul>
+                <li><strong>Nombre oficial</strong> de la distribución y creador o equipo responsable.</li>
+                <li><strong>Base y arquitectura</strong> (ej. basada en Debian, Ubuntu, Arch Linux, independiente, x86_64, ARM, etc.).</li>
+                <li><strong>Sitio web oficial</strong> activo con información del proyecto.</li>
+                <li><strong>Enlace directo de descarga</strong> de la imagen ISO funcional para su evaluación.</li>
+                <li><strong>Breve descripción</strong> del propósito de la distribución (escritorio, gaming, rescate, educación, servidores, etc.).</li>
+            </ul>
+
+            <p>Envía todos estos datos directamente a nuestro correo oficial: <a href="mailto:estrelaxossupport@https://gmail.com">estrelaxossupport@gmail.com</a></p>
+            
+            <a class="btn" href="mailto:estrelaxossupport@https://gmail.com">Enviar Solicitud por Correo</a>
+        </div>
+
+        <!-- Caja 2: Tabla de distribuciones actualmente en cola -->
+        <div class="box">
+            <h2 class="box-title">Distribuciones Actualmente en Lista de Espera</h2>
+            <p>Aquí aparecen los proyectos recibidos que están siendo evaluados antes de pasar al índice principal:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha de Solicitud</th>
+                        <th>Distribución</th>
+                        <th>Base / Tipo</th>
+                        <th>Sitio Web</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>—</td>
+                        <td><em>Sin proyectos pendientes (Cupos abiertos)</em></td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td>Esperando envíos</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="margin-top: 18px;">
+                <a class="btn" href="index.html">&larr; Volver al Índice Principal</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <strong>SlapDistro</strong> &copy; 2026 — Fundado por <strong>Bernard Silva</strong> (Creador de <strong>estrelaxOS</strong>) | Contacto: <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a>
+    </footer>
+</div>
+
+</body>
+</html>
