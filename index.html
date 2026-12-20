@@ -104,17 +104,17 @@
         }
 
         .search-bar input {
-            padding: 4px 8px;
+            padding: 5px 8px;
             border: 1px solid #000000;
             font-family: inherit;
             font-size: 12px;
             background-color: #ffffff;
             color: #000000;
-            width: 210px;
+            width: 220px;
         }
 
         .search-bar button {
-            padding: 4px 10px;
+            padding: 5px 12px;
             border: 1px solid #000000;
             background-color: #ffffff;
             color: #000000;
@@ -133,7 +133,7 @@
         #search-result {
             display: none;
             border-bottom: 2px solid #000000;
-            padding: 12px 20px;
+            padding: 14px 20px;
             background-color: #ffffff;
         }
 
@@ -208,6 +208,7 @@
             text-decoration: none;
             font-weight: bold;
             font-size: 12px;
+            cursor: pointer;
         }
 
         .btn:hover {
@@ -259,7 +260,7 @@
         </div>
     </header>
 
-    <!-- Menú + Barra de búsqueda estilo DistroWatch -->
+    <!-- Menú + Barra de búsqueda -->
     <nav>
         <div class="nav-links">
             <a href="index.html">Inicio</a>
@@ -268,13 +269,13 @@
             <a href="mailto:estrelaxossupport@https://gmail.com">Enviar Distro</a>
         </div>
 
-        <form class="search-bar" onsubmit="buscarDistro(event)">
-            <input type="text" id="distroInput" placeholder="Buscar distro en SlapDistro..." aria-label="Buscar distribución">
+        <form class="search-bar" id="searchForm">
+            <input type="text" id="distroInput" placeholder="Buscar distro (ej. estrelaxOS)..." autocomplete="off">
             <button type="submit">Buscar</button>
         </form>
     </nav>
 
-    <!-- Resultado dinámico del buscador -->
+    <!-- Caja donde aparece el resultado detectado -->
     <div id="search-result"></div>
 
     <!-- Cuerpo Principal -->
@@ -287,7 +288,7 @@
                 <p><strong>SlapDistro</strong> es un portal dedicado al seguimiento, análisis y catalogación de distribuciones GNU/Linux y sistemas operativos emergentes.</p>
                 <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo chileno <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
                 <a class="btn" href="estrelaxos.html">Ir a la página de estrelaxOS &rarr;</a>
-                <a class="btn" href="listadeespera.html">Ver Página de Lista de Espera &rarr;</a>
+                <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
             </div>
 
             <div class="box" id="espera">
@@ -300,7 +301,7 @@
 
             <div class="box" id="noticias">
                 <h2 class="box-title">Últimas Actualizaciones y Lanzamientos</h2>
-                <table>
+                <table id="tabla-noticias">
                     <thead>
                         <tr>
                             <th>Fecha</th>
@@ -310,12 +311,10 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
+                        <tr data-distro="estrelaxOS" data-url="estrelaxos.html" data-desc="Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.">
                             <td>20/12/2026</td>
                             <td>
                                 <img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon">
                                 <strong>estrelaxOS</strong>
                             </td>
                             <td>Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.</td>
-                            <td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td>
-                        </tr>
