@@ -31,6 +31,7 @@
             border: 2px solid #000000;
         }
 
+        /* Cabecera estilo DistroWatch con logo mediano y nítido */
         header {
             border-bottom: 2px solid #000000;
             padding: 12px 20px;
@@ -44,20 +45,29 @@
         .brand-area {
             display: flex;
             align-items: center;
-            gap: 15px;
+            gap: 18px;
+        }
+
+        .logo-wrapper {
+            width: 240px;
+            height: 110px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .brand-logo {
-            height: 85px;
-            width: auto;
+            width: 390px;
+            height: auto;
+            max-width: none;
             display: block;
-            object-fit: contain;
         }
 
         .brand-tagline {
             margin: 0;
             font-size: 12px;
-            max-width: 340px;
+            max-width: 320px;
             line-height: 1.4;
         }
 
@@ -132,6 +142,16 @@
             font-size: 11px;
         }
 
+        .mini-icon {
+            height: 20px;
+            width: auto;
+            vertical-align: middle;
+            margin-right: 6px;
+            border: 1px solid #000000;
+            padding: 1px;
+            background-color: #ffffff;
+        }
+
         .btn {
             display: inline-block;
             padding: 6px 12px;
@@ -177,7 +197,7 @@
 <div class="container">
     <header>
         <div class="brand-area">
-            <a href="index.html" style="background: none;">
+            <a href="index.html" class="logo-wrapper" style="background: none;">
                 <img src="9397.webp" alt="SlapDistro - De estrelaxOS" class="brand-logo">
             </a>
             <p class="brand-tagline">
@@ -204,7 +224,7 @@
             <div class="box" id="inicio">
                 <h2 class="box-title">Bienvenido a SlapDistro</h2>
                 <p><strong>SlapDistro</strong> es un portal dedicado al seguimiento, análisis y catalogación de distribuciones GNU/Linux y sistemas operativos emergentes.</p>
-                <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
+                <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo chileno <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
                 <a class="btn" href="estrelaxos.html">Ir a la página de estrelaxOS &rarr;</a>
             </div>
 
@@ -230,8 +250,11 @@
                     <tbody>
                         <tr>
                             <td>20/12/2026</td>
-                            <td><strong>estrelaxOS</strong></td>
-                            <td>Sistema operativo fundado por Bernard Silva.</td>
+                            <td>
+                                <img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon">
+                                <strong>estrelaxOS</strong>
+                            </td>
+                            <td>Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.</td>
                             <td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td>
                         </tr>
                         <tr>
@@ -262,7 +285,10 @@
                     <tbody>
                         <tr>
                             <td>1</td>
-                            <td><a href="estrelaxos.html">estrelaxOS</a></td>
+                            <td>
+                                <img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon">
+                                <a href="estrelaxos.html">estrelaxOS</a>
+                            </td>
                             <td>1250</td>
                         </tr>
                         <tr>
@@ -277,30 +303,3 @@
                         </tr>
                         <tr>
                             <td>4</td>
-                            <td>Linux Mint</td>
-                            <td>890</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>Fedora</td>
-                            <td>760</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="box">
-                <h2 class="box-title">En Lista de Espera</h2>
-                <p style="font-size: 12px;">Distros en revisión por soporte:</p>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Distro</th>
-                            <th>Estado</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><em>Cupo disponible</em></td>
-                            <td>En espera</td>
-                        </tr>
