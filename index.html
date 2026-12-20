@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SlapDistro - Índice de Distribuciones Linux y Sistemas Operativos</title>
     <style>
-        /* Estilos base: Fondo blanco y líneas negras */
         body {
             background-color: #ffffff;
             color: #000000;
@@ -26,14 +25,12 @@
             color: #ffffff;
         }
 
-        /* Contenedor principal */
         .container {
             max-width: 1150px;
             margin: 0 auto;
             border: 2px solid #000000;
         }
 
-        /* Cabecera estilo DistroWatch con logo a la izquierda */
         header {
             border-bottom: 2px solid #000000;
             padding: 12px 20px;
@@ -70,7 +67,6 @@
             line-height: 1.5;
         }
 
-        /* Barra de navegación */
         nav {
             border-bottom: 2px solid #000000;
             padding: 8px 20px;
@@ -80,13 +76,12 @@
         nav a {
             margin-right: 12px;
             text-decoration: none;
-            padding: 3px 8px;
+            padding: 4px 10px;
             border: 1px solid #000000;
             display: inline-block;
             margin-bottom: 4px;
         }
 
-        /* Diseño de columnas (Estilo DistroWatch) */
         .main-layout {
             display: flex;
             flex-wrap: wrap;
@@ -105,7 +100,6 @@
             padding: 20px;
         }
 
-        /* Cajas y Tablas con bordes negros */
         .box {
             border: 1px solid #000000;
             margin-bottom: 20px;
@@ -138,24 +132,28 @@
             font-size: 11px;
         }
 
-        /* Botón de contacto */
-        .btn-waitlist {
+        .btn {
             display: inline-block;
-            margin-top: 10px;
-            padding: 8px 14px;
+            padding: 6px 12px;
             border: 2px solid #000000;
             background-color: #ffffff;
             color: #000000;
             text-decoration: none;
             font-weight: bold;
+            font-size: 12px;
         }
 
-        .btn-waitlist:hover {
+        .btn:hover {
             background-color: #000000;
             color: #ffffff;
         }
 
-        /* Pie de página */
+        .btn-small {
+            padding: 3px 8px;
+            border: 1px solid #000000;
+            font-size: 11px;
+        }
+
         footer {
             border-top: 2px solid #000000;
             padding: 12px 20px;
@@ -163,7 +161,6 @@
             font-size: 12px;
         }
 
-        /* Adaptación móvil */
         @media (max-width: 768px) {
             .content-column {
                 border-right: none;
@@ -178,10 +175,9 @@
 <body>
 
 <div class="container">
-    <!-- Cabecera con Logo a la izquierda como DistroWatch -->
     <header>
         <div class="brand-area">
-            <a href="#inicio" style="background: none;">
+            <a href="index.html" style="background: none;">
                 <img src="9397.webp" alt="SlapDistro - De estrelaxOS" class="brand-logo">
             </a>
             <p class="brand-tagline">
@@ -194,32 +190,30 @@
         </div>
     </header>
 
-    <!-- Menú -->
     <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#noticias">Últimas Noticias</a>
+        <a href="index.html">Inicio</a>
+        <a href="estrelaxos.html">Ficha: estrelaxOS</a>
         <a href="#espera">Lista de Espera</a>
         <a href="mailto:estrelaxossupport@https://gmail.com">Enviar Distro</a>
     </nav>
 
-    <!-- Cuerpo Principal -->
     <div class="main-layout">
         
-        <!-- Columna Izquierda: Información, Lista de espera y Noticias -->
         <div class="content-column">
             
             <div class="box" id="inicio">
                 <h2 class="box-title">Bienvenido a SlapDistro</h2>
                 <p><strong>SlapDistro</strong> es un portal dedicado al seguimiento, análisis y catalogación de distribuciones GNU/Linux y sistemas operativos emergentes.</p>
                 <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
+                <a class="btn" href="estrelaxos.html">Ir a la página de estrelaxOS &rarr;</a>
             </div>
 
             <div class="box" id="espera">
                 <h2 class="box-title">¿Quieres agregar tu distribución? (Lista de Espera)</h2>
                 <p>Al igual que en DistroWatch, todas las distribuciones nuevas pasan por una revisión antes de entrar al índice principal.</p>
-                <p>Para ingresar a la <strong>lista de espera</strong>, debes contactar directamente con nuestro equipo de soporte enviando el nombre de tu distro, arquitectura, enlace de descarga y página web oficial a:</p>
+                <p>Para ingresar a la <strong>lista de espera</strong>, contacta con soporte enviando el nombre de tu distro, arquitectura, enlace de descarga y web oficial a:</p>
                 <p><strong>Correo de Soporte:</strong> <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a></p>
-                <a class="btn-waitlist" href="mailto:estrelaxossupport@https://gmail.com">Contactar Soporte para Lista de Espera</a>
+                <a class="btn" href="mailto:estrelaxossupport@https://gmail.com">Contactar Soporte para Lista de Espera</a>
             </div>
 
             <div class="box" id="noticias">
@@ -229,19 +223,22 @@
                         <tr>
                             <th>Fecha</th>
                             <th>Distribución</th>
-                            <th>Descripción / Novedades</th>
+                            <th>Descripción</th>
+                            <th>Acción</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td>20/12/2026</td>
                             <td><strong>estrelaxOS</strong></td>
-                            <td>Proyecto destacado del fundador Bernard Silva. Disponible en el índice principal de SlapDistro.</td>
+                            <td>Sistema operativo fundado por Bernard Silva.</td>
+                            <td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td>
                         </tr>
                         <tr>
                             <td>19/12/2026</td>
                             <td><strong>SlapDistro Web</strong></td>
-                            <td>Apertura oficial del portal y recepción de solicitudes para la lista de espera.</td>
+                            <td>Apertura oficial del portal y lista de espera.</td>
+                            <td><a class="btn btn-small" href="#espera">Solicitar</a></td>
                         </tr>
                     </tbody>
                 </table>
@@ -249,7 +246,6 @@
 
         </div>
 
-        <!-- Columna Derecha: Ranking y Lista de Espera -->
         <div class="sidebar-column">
             
             <div class="box">
@@ -266,7 +262,7 @@
                     <tbody>
                         <tr>
                             <td>1</td>
-                            <td><strong>estrelaxOS</strong></td>
+                            <td><a href="estrelaxos.html">estrelaxOS</a></td>
                             <td>1250</td>
                         </tr>
                         <tr>
@@ -300,3 +296,11 @@
                     <thead>
                         <tr>
                             <th>Distro</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><em>Cupo disponible</em></td>
+                            <td>En espera</td>
+                        </tr>
