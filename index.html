@@ -1,290 +1,186 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SlapDistro - Índice de Distribuciones Linux y Sistemas Operativos</title>
-    <style>
-        body {
-            background-color: #ffffff;
-            color: #000000;
-            font-family: Verdana, Arial, Helvetica, sans-serif;
-            font-size: 13px;
-            margin: 0;
-            padding: 15px;
-        }
-        a {
-            color: #000000;
-            font-weight: bold;
-            text-decoration: underline;
-        }
-        a:hover {
-            background-color: #000000;
-            color: #ffffff;
-        }
-        .container {
-            max-width: 1150px;
-            margin: 0 auto;
-            border: 2px solid #000000;
-        }
-        header {
-            border-bottom: 2px solid #000000;
-            padding: 12px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        .brand-area {
-            display: flex;
-            align-items: center;
-            gap: 18px;
-        }
-        .logo-wrapper {
-            width: 240px;
-            height: 110px;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .brand-logo {
-            width: 390px;
-            height: auto;
-            max-width: none;
-            display: block;
-        }
-        .brand-tagline {
-            margin: 0;
-            font-size: 12px;
-            max-width: 320px;
-            line-height: 1.4;
-        }
-        .founder-info {
-            text-align: right;
-            font-size: 12px;
-            line-height: 1.5;
-        }
-        nav {
-            border-bottom: 2px solid #000000;
-            padding: 8px 20px;
-            background-color: #ffffff;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-        .nav-links a {
-            margin-right: 10px;
-            text-decoration: none;
-            padding: 4px 10px;
-            border: 1px solid #000000;
-            display: inline-block;
-            margin-bottom: 4px;
-        }
-        .search-bar {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .search-bar input {
-            padding: 5px 8px;
-            border: 1px solid #000000;
-            font-family: inherit;
-            font-size: 12px;
-            background-color: #ffffff;
-            color: #000000;
-            width: 220px;
-        }
-        .search-bar button {
-            padding: 5px 12px;
-            border: 1px solid #000000;
-            background-color: #ffffff;
-            color: #000000;
-            font-family: inherit;
-            font-size: 12px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-        .search-bar button:hover {
-            background-color: #000000;
-            color: #ffffff;
-        }
-        #search-result {
-            display: none;
-            border-bottom: 2px solid #000000;
-            padding: 14px 20px;
-            background-color: #ffffff;
-        }
-        .main-layout {
-            display: flex;
-            flex-wrap: wrap;
-        }
-        .content-column {
-            flex: 3;
-            min-width: 60%;
-            padding: 20px;
-            border-right: 2px solid #000000;
-        }
-        .sidebar-column {
-            flex: 1;
-            min-width: 260px;
-            padding: 20px;
-        }
-        .box {
-            border: 1px solid #000000;
-            margin-bottom: 20px;
-            padding: 15px;
-        }
-        .box-title {
-            border-bottom: 1px solid #000000;
-            padding-bottom: 6px;
-            margin: 0 0 12px 0;
-            font-size: 15px;
-            text-transform: uppercase;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 10px;
-        }
-        th, td {
-            border: 1px solid #000000;
-            padding: 7px 10px;
-            text-align: left;
-        }
-        th {
-            font-weight: bold;
-            text-transform: uppercase;
-            font-size: 11px;
-        }
-        .mini-icon {
-            height: 20px;
-            width: auto;
-            vertical-align: middle;
-            margin-right: 6px;
-            border: 1px solid #000000;
-            padding: 1px;
-            background-color: #ffffff;
-        }
-        .btn {
-            display: inline-block;
-            margin-top: 8px;
-            margin-right: 8px;
-            padding: 6px 12px;
-            border: 2px solid #000000;
-            background-color: #ffffff;
-            color: #000000;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 12px;
-            cursor: pointer;
-        }
-        .btn:hover {
-            background-color: #000000;
-            color: #ffffff;
-        }
-        .btn-small {
-            padding: 3px 8px;
-            border: 1px solid #000000;
-            font-size: 11px;
-            margin-top: 4px;
-        }
-        footer {
-            border-top: 2px solid #000000;
-            padding: 12px 20px;
-            text-align: center;
-            font-size: 12px;
-        }
-        @media (max-width: 768px) {
-            .content-column {
-                border-right: none;
-                border-bottom: 2px solid #000000;
-            }
-            .founder-info {
-                text-align: left;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SlapDistro - Índice de Distribuciones Linux</title>
+<style>
+body{background:#fff;color:#000;font-family:Verdana,Arial,sans-serif;font-size:13px;margin:0;padding:15px}
+a{color:#000;font-weight:bold;text-decoration:underline}
+a:hover{background:#000;color:#fff}
+.container{max-width:1150px;margin:0 auto;border:2px solid #000}
+header{border-bottom:2px solid #000;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.brand-area{display:flex;align-items:center;gap:18px}
+.logo-wrapper{width:240px;height:110px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.brand-logo{width:390px;height:auto;max-width:none;display:block}
+.brand-tagline{margin:0;font-size:12px;max-width:320px;line-height:1.4}
+.founder-info{text-align:right;font-size:12px;line-height:1.5}
+nav{border-bottom:2px solid #000;padding:8px 20px;background:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.nav-links a{margin-right:10px;text-decoration:none;padding:4px 10px;border:1px solid #000;display:inline-block;margin-bottom:4px}
+.search-bar{display:flex;align-items:center;gap:6px}
+.search-bar input{padding:5px 8px;border:1px solid #000;font-family:inherit;font-size:12px;background:#fff;color:#000;width:220px}
+.search-bar button{padding:5px 12px;border:1px solid #000;background:#fff;color:#000;font-family:inherit;font-size:12px;font-weight:bold;cursor:pointer}
+.search-bar button:hover{background:#000;color:#fff}
+#search-result{display:none;border-bottom:2px solid #000;padding:14px 20px;background:#fff}
+.main-layout{display:flex;flex-wrap:wrap}
+.content-column{flex:3;min-width:60%;padding:20px;border-right:2px solid #000}
+.sidebar-column{flex:1;min-width:260px;padding:20px}
+.box{border:1px solid #000;margin-bottom:20px;padding:15px}
+.box-title{border-bottom:1px solid #000;padding-bottom:6px;margin:0 0 12px 0;font-size:15px;text-transform:uppercase}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border:1px solid #000;padding:7px 10px;text-align:left}
+th{font-weight:bold;text-transform:uppercase;font-size:11px}
+.mini-icon{height:20px;width:auto;vertical-align:middle;margin-right:6px;border:1px solid #000;padding:1px;background:#fff}
+.btn{display:inline-block;margin-top:8px;margin-right:8px;padding:6px 12px;border:2px solid #000;background:#fff;color:#000;text-decoration:none;font-weight:bold;font-size:12px;cursor:pointer}
+.btn:hover{background:#000;color:#fff}
+.btn-small{padding:3px 8px;border:1px solid #000;font-size:11px;margin-top:4px}
+footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:12px}
+@media(max-width:768px){.content-column{border-right:none;border-bottom:2px solid #000}.founder-info{text-align:left}}
+</style>
 </head>
 <body>
-
 <div class="container">
-    <header>
-        <div class="brand-area">
-            <a href="index.html" class="logo-wrapper" style="background: none;">
-                <img src="9397.webp" alt="SlapDistro - De estrelaxOS" class="brand-logo">
-            </a>
-            <p class="brand-tagline">
-                Directorio, noticias y ranking de distribuciones Linux y sistemas independientes.
-            </p>
-        </div>
-        <div class="founder-info">
-            <strong>Fundador:</strong> Bernard Silva<br>
-            <strong>Proyecto Principal:</strong> estrelaxOS
-        </div>
-    </header>
+<header>
+  <div class="brand-area">
+    <a href="index.html" class="logo-wrapper" style="background:none;"><img src="9397.webp" alt="SlapDistro" class="brand-logo"></a>
+    <p class="brand-tagline">Directorio, noticias y ranking de distribuciones Linux y sistemas independientes.</p>
+  </div>
+  <div class="founder-info"><strong>Fundador:</strong> Bernard Silva<br><strong>Proyecto Principal:</strong> estrelaxOS</div>
+</header>
 
-    <nav>
-        <div class="nav-links">
-            <a href="index.html">Inicio</a>
-            <a href="estrelaxos.html">Ficha: estrelaxOS</a>
-            <a href="listadeespera.html">Lista de Espera</a>
-            <a href="mailto:estrelaxossupport@gmail.com">Enviar Distro</a>
-        </div>
+<nav>
+  <div class="nav-links">
+    <a href="index.html">Inicio</a>
+    <a href="estrelaxos.html">Ficha: estrelaxOS</a>
+    <a href="listadeespera.html">Lista de Espera</a>
+    <a href="mailto:estrelaxossupport@gmail.com">Enviar Distro</a>
+  </div>
+  <div class="search-bar">
+    <input type="text" id="distroInput" placeholder="Buscar distro (ej. estrelaxOS)...">
+    <button type="button" id="btnBuscar">Buscar</button>
+  </div>
+</nav>
 
-        <div class="search-bar">
-            <input type="text" id="distroInput" placeholder="Buscar distro (ej. estrelaxOS)..." onkeyup="buscarDistro()">
-            <button type="button" onclick="buscarDistro()">Buscar</button>
-        </div>
-    </nav>
+<div id="search-result"></div>
 
-    <div id="search-result"></div>
+<div class="main-layout">
+  <div class="content-column">
+    <div class="box" id="inicio">
+      <h2 class="box-title">Bienvenido a SlapDistro</h2>
+      <p><strong>SlapDistro</strong> es un portal dedicado al seguimiento, análisis y catalogación de distribuciones GNU/Linux y sistemas operativos emergentes.</p>
+      <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo chileno <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
+      <a class="btn" href="estrelaxos.html">Ir a la página de estrelaxOS &rarr;</a>
+      <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
+    </div>
 
-    <div class="main-layout">
-        <div class="content-column">
-            <div class="box" id="inicio">
-                <h2 class="box-title">Bienvenido a SlapDistro</h2>
-                <p><strong>SlapDistro</strong> es un portal dedicado al seguimiento, análisis y catalogación de distribuciones GNU/Linux y sistemas operativos emergentes.</p>
-                <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo chileno <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
-                <a class="btn" href="estrelaxos.html">Ir a la página de estrelaxOS &rarr;</a>
-                <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
-            </div>
+    <div class="box" id="espera">
+      <h2 class="box-title">¿Quieres agregar tu distribución? (Lista de Espera)</h2>
+      <p>Al igual que en DistroWatch, todas las distribuciones nuevas pasan por una revisión antes de entrar al índice principal.</p>
+      <p>Para ingresar a la <strong>lista de espera</strong>, consulta los requisitos o contacta directamente con nuestro soporte en <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a>:</p>
+      <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
+      <a class="btn" href="mailto:estrelaxossupport@gmail.com">Contactar Soporte</a>
+    </div>
 
-            <div class="box" id="espera">
-                <h2 class="box-title">¿Quieres agregar tu distribución? (Lista de Espera)</h2>
-                <p>Al igual que en DistroWatch, todas las distribuciones nuevas pasan por una revisión antes de entrar al índice principal.</p>
-                <p>Para ingresar a la <strong>lista de espera</strong>, consulta los requisitos o contacta directamente con nuestro soporte en <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a>:</p>
-                <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
-                <a class="btn" href="mailto:estrelaxossupport@gmail.com">Contactar Soporte</a>
-            </div>
+    <div class="box" id="noticias">
+      <h2 class="box-title">Últimas Actualizaciones y Lanzamientos</h2>
+      <table>
+        <thead>
+          <tr><th>Fecha</th><th>Distribución</th><th>Descripción</th><th>Acción</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>20/12/2026</td>
+            <td><img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon"><strong>estrelaxOS</strong></td>
+            <td>Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.</td>
+            <td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td>
+          </tr>
+          <tr>
+            <td>19/12/2026</td>
+            <td><strong>SlapDistro Web</strong></td>
+            <td>Apertura oficial del portal y lista de espera.</td>
+            <td><a class="btn btn-small" href="listadeespera.html">Lista de Espera</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 
-            <div class="box" id="noticias">
-                <h2 class="box-title">Últimas Actualizaciones y Lanzamientos</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Fecha</th>
-                            <th>Distribución</th>
-                            <th>Descripción</th>
-                            <th>Acción</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="fila-distro" data-nombre="estrelaxOS" data-url="estrelaxos.html" data-desc="Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.">
-                            <td>20/12/2026</td>
-                            <td>
-                                <img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon">
-                                <strong>estrelaxOS</strong>
-                            </td>
-                            <td>Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.</td>
-                            <td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td>
-                        </tr>
-                        <tr>
-                            <td>19/12/2026</td>
-                            <td><strong>SlapDistro Web</strong></td>
-                            <td>Apertura oficial del portal y lista de espera.</td>
-                            <td><a class="btn btn-small" href="listadeespera.html">Lista de Espera</a></td>
-                        </tr>
+  <div class="sidebar-column">
+    <div class="box">
+      <h2 class="box-title">Ranking de Popularidad</h2>
+      <p style="font-size:11px;">Visitas diarias promedio (HPD)</p>
+      <table>
+        <thead><tr><th>#</th><th>Distribución</th><th>HPD</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon"><a href="estrelaxos.html">estrelaxOS</a></td><td>1250</td></tr>
+          <tr><td>2</td><td>Debian</td><td>1120</td></tr>
+          <tr><td>3</td><td>Arch Linux</td><td>980</td></tr>
+          <tr><td>4</td><td>Linux Mint</td><td>890</td></tr>
+          <tr><td>5</td><td>Fedora</td><td>760</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="box-title">En Lista de Espera</h2>
+      <p style="font-size:12px;">Distros en revisión por soporte:</p>
+      <table>
+        <thead><tr><th>Distro</th><th>Estado</th></tr></thead>
+        <tbody><tr><td><em>Cupo disponible</em></td><td>En espera</td></tr></tbody>
+      </table>
+      <div style="margin-top:10px;"><a class="btn btn-small" href="listadeespera.html">Ir a Lista de Espera &rarr;</a></div>
+    </div>
+  </div>
+</div>
+
+<footer><strong>SlapDistro</strong> &copy; 2026 — Fundado por <strong>Bernard Silva</strong> (Creador de <strong>estrelaxOS</strong>) | Contacto: <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a></footer>
+</div>
+
+<script>
+(function() {
+  var distros = [
+    { nombre: "estrelaxOS", url: "estrelaxos.html", desc: "Distribución Linux chilena (5 ediciones) fundada por Bernard Silva." },
+    { nombre: "Debian", url: "#noticias", desc: "Sistema operativo libre universal." },
+    { nombre: "Arch Linux", url: "#noticias", desc: "Distribución ligera de lanzamiento continuo." },
+    { nombre: "Linux Mint", url: "#noticias", desc: "Distribución orientada al escritorio." },
+    { nombre: "Fedora", url: "#noticias", desc: "Distribución impulsada por la comunidad." }
+  ];
+
+  var input = document.getElementById("distroInput");
+  var btn = document.getElementById("btnBuscar");
+  var caja = document.getElementById("search-result");
+
+  function buscar() {
+    var texto = input.value.trim();
+    if (texto === "") {
+      caja.style.display = "none";
+      caja.innerHTML = "";
+      return;
+    }
+
+    var resultados = [];
+    for (var i = 0; i < distros.length; i++) {
+      if (distros[i].nombre.toLowerCase().indexOf(texto.toLowerCase()) !== -1) {
+        resultados.push(distros[i]);
+      }
+    }
+
+    caja.style.display = "block";
+    if (resultados.length > 0) {
+      var html = "<strong>✓ Encontrada en SlapDistro:</strong><ul style='margin:8px 0;'>";
+      for (var j = 0; j < resultados.length; j++) {
+        html += "<li><strong>" + resultados[j].nombre + "</strong> — " + resultados[j].desc + " <a href='" + resultados[j].url + "'>Ver ficha &rarr;</a></li>";
+      }
+      html += "</ul><button type='button' id='btnCerrarBusqueda' style='border:1px solid #000;background:#fff;cursor:pointer;padding:3px 8px;font-size:11px;'>Cerrar</button>";
+      caja.innerHTML = html;
+    } else {
+      var seguro = texto.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      caja.innerHTML = "<p style='margin:0 0 8px 0;'><strong>✗ \"" + seguro + "\" no está registrada en SlapDistro.</strong></p>" +
+                       "<a class='btn btn-small' href='listadeespera.html'>Ir a la Lista de Espera / Agregar &rarr;</a> " +
+                       "<button type='button' id='btnCerrarBusqueda' style='border:1px solid #000;background:#fff;cursor:pointer;padding:3px 8px;font-size:11px;'>Cerrar</button>";
+    }
+
+    var btnCerrar = document.getElementById("btnCerrarBusqueda");
+    if (btnCerrar) {
+      btnCerrar.onclick = function() {
+        input.value = "";
