@@ -47,7 +47,6 @@ footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:1
   </div>
   <div class="founder-info"><strong>Fundador:</strong> Bernard Silva<br><strong>Proyecto Principal:</strong> estrelaxOS</div>
 </header>
-
 <nav>
   <div class="nav-links">
     <a href="index.html">Inicio</a>
@@ -60,9 +59,7 @@ footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:1
     <button type="button" id="btnBuscar">Buscar</button>
   </div>
 </nav>
-
 <div id="search-result"></div>
-
 <div class="main-layout">
   <div class="content-column">
     <div class="box" id="inicio">
@@ -72,7 +69,6 @@ footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:1
       <a class="btn" href="estrelaxos.html">Ir a la página de estrelaxOS &rarr;</a>
       <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
     </div>
-
     <div class="box" id="espera">
       <h2 class="box-title">¿Quieres agregar tu distribución? (Lista de Espera)</h2>
       <p>Al igual que en DistroWatch, todas las distribuciones nuevas pasan por una revisión antes de entrar al índice principal.</p>
@@ -80,31 +76,17 @@ footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:1
       <a class="btn" href="listadeespera.html">Ir a la Lista de Espera &rarr;</a>
       <a class="btn" href="mailto:estrelaxossupport@gmail.com">Contactar Soporte</a>
     </div>
-
     <div class="box" id="noticias">
       <h2 class="box-title">Últimas Actualizaciones y Lanzamientos</h2>
       <table>
-        <thead>
-          <tr><th>Fecha</th><th>Distribución</th><th>Descripción</th><th>Acción</th></tr>
-        </thead>
+        <thead><tr><th>Fecha</th><th>Distribución</th><th>Descripción</th><th>Acción</th></tr></thead>
         <tbody>
-          <tr>
-            <td>20/12/2026</td>
-            <td><img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon"><strong>estrelaxOS</strong></td>
-            <td>Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.</td>
-            <td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td>
-          </tr>
-          <tr>
-            <td>19/12/2026</td>
-            <td><strong>SlapDistro Web</strong></td>
-            <td>Apertura oficial del portal y lista de espera.</td>
-            <td><a class="btn btn-small" href="listadeespera.html">Lista de Espera</a></td>
-          </tr>
+          <tr><td>20/12/2026</td><td><img src="Canva - download(1).webp" alt="estrelaxOS" class="mini-icon"><strong>estrelaxOS</strong></td><td>Distribución Linux chilena (5 ediciones) fundada por Bernard Silva.</td><td><a class="btn btn-small" href="estrelaxos.html">Ver Distro</a></td></tr>
+          <tr><td>19/12/2026</td><td><strong>SlapDistro Web</strong></td><td>Apertura oficial del portal y lista de espera.</td><td><a class="btn btn-small" href="listadeespera.html">Lista de Espera</a></td></tr>
         </tbody>
       </table>
     </div>
   </div>
-
   <div class="sidebar-column">
     <div class="box">
       <h2 class="box-title">Ranking de Popularidad</h2>
@@ -120,7 +102,6 @@ footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:1
         </tbody>
       </table>
     </div>
-
     <div class="box">
       <h2 class="box-title">En Lista de Espera</h2>
       <p style="font-size:12px;">Distros en revisión por soporte:</p>
@@ -132,55 +113,46 @@ footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:1
     </div>
   </div>
 </div>
-
 <footer><strong>SlapDistro</strong> &copy; 2026 — Fundado por <strong>Bernard Silva</strong> (Creador de <strong>estrelaxOS</strong>) | Contacto: <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a></footer>
 </div>
-
 <script>
-(function() {
-  var distros = [
-    { nombre: "estrelaxOS", url: "estrelaxos.html", desc: "Distribución Linux chilena (5 ediciones) fundada por Bernard Silva." },
-    { nombre: "Debian", url: "#noticias", desc: "Sistema operativo libre universal." },
-    { nombre: "Arch Linux", url: "#noticias", desc: "Distribución ligera de lanzamiento continuo." },
-    { nombre: "Linux Mint", url: "#noticias", desc: "Distribución orientada al escritorio." },
-    { nombre: "Fedora", url: "#noticias", desc: "Distribución impulsada por la comunidad." }
+(function(){
+  var distros=[
+    {nombre:"estrelaxOS",url:"estrelaxos.html",desc:"Distribución Linux chilena (5 ediciones) fundada por Bernard Silva."},
+    {nombre:"Debian",url:"#noticias",desc:"Sistema operativo libre universal."},
+    {nombre:"Arch Linux",url:"#noticias",desc:"Distribución ligera de lanzamiento continuo."},
+    {nombre:"Linux Mint",url:"#noticias",desc:"Distribución orientada al escritorio."},
+    {nombre:"Fedora",url:"#noticias",desc:"Distribución impulsada por la comunidad."}
   ];
-
-  var input = document.getElementById("distroInput");
-  var btn = document.getElementById("btnBuscar");
-  var caja = document.getElementById("search-result");
-
-  function buscar() {
-    var texto = input.value.trim();
-    if (texto === "") {
-      caja.style.display = "none";
-      caja.innerHTML = "";
-      return;
+  var input=document.getElementById("distroInput");
+  var btn=document.getElementById("btnBuscar");
+  var caja=document.getElementById("search-result");
+  function buscar(){
+    var texto=input.value.trim();
+    if(texto===""){caja.style.display="none";caja.innerHTML="";return;}
+    var res=[];
+    for(var i=0;i<distros.length;i++){
+      if(distros[i].nombre.toLowerCase().indexOf(texto.toLowerCase())!==-1){res.push(distros[i]);}
     }
-
-    var resultados = [];
-    for (var i = 0; i < distros.length; i++) {
-      if (distros[i].nombre.toLowerCase().indexOf(texto.toLowerCase()) !== -1) {
-        resultados.push(distros[i]);
+    caja.style.display="block";
+    if(res.length>0){
+      var html="<strong>✓ Encontrada en SlapDistro:</strong><ul style='margin:8px 0;'>";
+      for(var j=0;j<res.length;j++){
+        html+="<li><strong>"+res[j].nombre+"</strong> — "+res[j].desc+" <a href='"+res[j].url+"'>Ver ficha &rarr;</a></li>";
       }
+      html+="</ul><button type='button' id='btnCerrarBusqueda' style='border:1px solid #000;background:#fff;cursor:pointer;padding:3px 8px;font-size:11px;'>Cerrar</button>";
+      caja.innerHTML=html;
+    }else{
+      var seguro=texto.replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      caja.innerHTML="<p style='margin:0 0 8px 0;'><strong>✗ \""+seguro+"\" no está registrada en SlapDistro.</strong></p><a class='btn btn-small' href='listadeespera.html'>Ir a la Lista de Espera / Agregar &rarr;</a> <button type='button' id='btnCerrarBusqueda' style='border:1px solid #000;background:#fff;cursor:pointer;padding:3px 8px;font-size:11px;'>Cerrar</button>";
     }
-
-    caja.style.display = "block";
-    if (resultados.length > 0) {
-      var html = "<strong>✓ Encontrada en SlapDistro:</strong><ul style='margin:8px 0;'>";
-      for (var j = 0; j < resultados.length; j++) {
-        html += "<li><strong>" + resultados[j].nombre + "</strong> — " + resultados[j].desc + " <a href='" + resultados[j].url + "'>Ver ficha &rarr;</a></li>";
-      }
-      html += "</ul><button type='button' id='btnCerrarBusqueda' style='border:1px solid #000;background:#fff;cursor:pointer;padding:3px 8px;font-size:11px;'>Cerrar</button>";
-      caja.innerHTML = html;
-    } else {
-      var seguro = texto.replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      caja.innerHTML = "<p style='margin:0 0 8px 0;'><strong>✗ \"" + seguro + "\" no está registrada en SlapDistro.</strong></p>" +
-                       "<a class='btn btn-small' href='listadeespera.html'>Ir a la Lista de Espera / Agregar &rarr;</a> " +
-                       "<button type='button' id='btnCerrarBusqueda' style='border:1px solid #000;background:#fff;cursor:pointer;padding:3px 8px;font-size:11px;'>Cerrar</button>";
-    }
-
-    var btnCerrar = document.getElementById("btnCerrarBusqueda");
-    if (btnCerrar) {
-      btnCerrar.onclick = function() {
-        input.value = "";
+    var btnCerrar=document.getElementById("btnCerrarBusqueda");
+    if(btnCerrar){btnCerrar.onclick=function(){input.value="";caja.style.display="none";caja.innerHTML="";};}
+  }
+  btn.addEventListener("click",buscar);
+  input.addEventListener("input",buscar);
+  input.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();buscar();}});
+})();
+</script>
+</body>
+</html>
