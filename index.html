@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SlapDistro - Índice de Distribuciones Linux y Sistemas Operativos</title>
+    <style>
+        /* Estilos base: Fondo blanco y líneas negras */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Verdana, Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            margin: 0;
+            padding: 15px;
+        }
+
+        a {
+            color: #000000;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        a:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            border: 2px solid #000000;
+        }
+
+        /* Cabecera estilo DistroWatch con logo a la izquierda */
+        header {
+            border-bottom: 2px solid #000000;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand-logo {
+            height: 85px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        .brand-tagline {
+            margin: 0;
+            font-size: 12px;
+            max-width: 340px;
+            line-height: 1.4;
+        }
+
+        .founder-info {
+            text-align: right;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        /* Barra de navegación */
+        nav {
+            border-bottom: 2px solid #000000;
+            padding: 8px 20px;
+            background-color: #ffffff;
+        }
+
+        nav a {
+            margin-right: 12px;
+            text-decoration: none;
+            padding: 3px 8px;
+            border: 1px solid #000000;
+            display: inline-block;
+            margin-bottom: 4px;
+        }
+
+        /* Diseño de columnas (Estilo DistroWatch) */
+        .main-layout {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .content-column {
+            flex: 3;
+            min-width: 60%;
+            padding: 20px;
+            border-right: 2px solid #000000;
+        }
+
+        .sidebar-column {
+            flex: 1;
+            min-width: 260px;
+            padding: 20px;
+        }
+
+        /* Cajas y Tablas con bordes negros */
+        .box {
+            border: 1px solid #000000;
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+
+        .box-title {
+            border-bottom: 1px solid #000000;
+            padding-bottom: 6px;
+            margin: 0 0 12px 0;
+            font-size: 15px;
+            text-transform: uppercase;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #000000;
+            padding: 7px 10px;
+            text-align: left;
+        }
+
+        th {
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        /* Botón de contacto */
+        .btn-waitlist {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 14px;
+            border: 2px solid #000000;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-waitlist:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        /* Pie de página */
+        footer {
+            border-top: 2px solid #000000;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        /* Adaptación móvil */
+        @media (max-width: 768px) {
+            .content-column {
+                border-right: none;
+                border-bottom: 2px solid #000000;
+            }
+            .founder-info {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Cabecera con Logo a la izquierda como DistroWatch -->
+    <header>
+        <div class="brand-area">
+            <a href="#inicio" style="background: none;">
+                <img src="9397.webp" alt="SlapDistro - De estrelaxOS" class="brand-logo">
+            </a>
+            <p class="brand-tagline">
+                Directorio, noticias y ranking de distribuciones Linux y sistemas independientes.
+            </p>
+        </div>
+        <div class="founder-info">
+            <strong>Fundador:</strong> Bernard Silva<br>
+            <strong>Proyecto Principal:</strong> estrelaxOS
+        </div>
+    </header>
+
+    <!-- Menú -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#noticias">Últimas Noticias</a>
+        <a href="#espera">Lista de Espera</a>
+        <a href="mailto:estrelaxossupport@https://gmail.com">Enviar Distro</a>
+    </nav>
+
+    <!-- Cuerpo Principal -->
+    <div class="main-layout">
+        
+        <!-- Columna Izquierda: Información, Lista de espera y Noticias -->
+        <div class="content-column">
+            
+            <div class="box" id="inicio">
+                <h2 class="box-title">Bienvenido a SlapDistro</h2>
+                <p><strong>SlapDistro</strong> es un portal dedicado al seguimiento, análisis y catalogación de distribuciones GNU/Linux y sistemas operativos emergentes.</p>
+                <p>Este proyecto fue fundado por <strong>Bernard Silva</strong>, creador del sistema operativo <strong>estrelaxOS</strong>, con el objetivo de dar visibilidad tanto a proyectos consolidados como a distribuciones independientes.</p>
+            </div>
+
+            <div class="box" id="espera">
+                <h2 class="box-title">¿Quieres agregar tu distribución? (Lista de Espera)</h2>
+                <p>Al igual que en DistroWatch, todas las distribuciones nuevas pasan por una revisión antes de entrar al índice principal.</p>
+                <p>Para ingresar a la <strong>lista de espera</strong>, debes contactar directamente con nuestro equipo de soporte enviando el nombre de tu distro, arquitectura, enlace de descarga y página web oficial a:</p>
+                <p><strong>Correo de Soporte:</strong> <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a></p>
+                <a class="btn-waitlist" href="mailto:estrelaxossupport@https://gmail.com">Contactar Soporte para Lista de Espera</a>
+            </div>
+
+            <div class="box" id="noticias">
+                <h2 class="box-title">Últimas Actualizaciones y Lanzamientos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Distribución</th>
+                            <th>Descripción / Novedades</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>20/12/2026</td>
+                            <td><strong>estrelaxOS</strong></td>
+                            <td>Proyecto destacado del fundador Bernard Silva. Disponible en el índice principal de SlapDistro.</td>
+                        </tr>
+                        <tr>
+                            <td>19/12/2026</td>
+                            <td><strong>SlapDistro Web</strong></td>
+                            <td>Apertura oficial del portal y recepción de solicitudes para la lista de espera.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <!-- Columna Derecha: Ranking y Lista de Espera -->
+        <div class="sidebar-column">
+            
+            <div class="box">
+                <h2 class="box-title">Ranking de Popularidad</h2>
+                <p style="font-size: 11px;">Visitas diarias promedio (HPD)</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Distribución</th>
+                            <th>HPD</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>estrelaxOS</strong></td>
+                            <td>1250</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Debian</td>
+                            <td>1120</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Arch Linux</td>
+                            <td>980</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Linux Mint</td>
+                            <td>890</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Fedora</td>
+                            <td>760</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="box">
+                <h2 class="box-title">En Lista de Espera</h2>
+                <p style="font-size: 12px;">Distros en revisión por soporte:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Distro</th>
