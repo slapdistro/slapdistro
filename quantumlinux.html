@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="icon.png" type="image/png">
+<title>Quantum Linux - Ficha | SlapDistro</title>
+<style>
+body{background:#fff;color:#000;font-family:Verdana,Arial,sans-serif;font-size:13px;margin:0;padding:15px}
+a{color:#000;font-weight:bold;text-decoration:underline}
+a:hover{background:#000;color:#fff}
+.container{max-width:1150px;margin:0 auto;border:2px solid #000}
+header{border-bottom:2px solid #000;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.brand-area{display:flex;align-items:center;gap:18px}
+.logo-wrapper{width:240px;height:110px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.brand-logo{width:390px;height:auto;max-width:none;display:block}
+.brand-tagline{margin:0;font-size:12px;max-width:320px;line-height:1.4}
+.founder-info{text-align:right;font-size:12px;line-height:1.5}
+nav{border-bottom:2px solid #000;padding:8px 20px;background:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.nav-links a{margin-right:10px;text-decoration:none;padding:4px 10px;border:1px solid #000;display:inline-block;margin-bottom:4px}
+.main-layout{display:flex;flex-wrap:wrap}
+.content-column{flex:3;min-width:60%;padding:20px;border-right:2px solid #000}
+.sidebar-column{flex:1;min-width:260px;padding:20px}
+.box{border:1px solid #000;margin-bottom:20px;padding:15px}
+.box-title{border-bottom:1px solid #000;padding-bottom:6px;margin:0 0 12px 0;font-size:15px;text-transform:uppercase}
+.distro-header{display:flex;align-items:center;gap:16px;margin-bottom:15px;padding-bottom:15px;border-bottom:1px solid #000}
+.distro-logo{width:75px;height:75px;object-fit:contain;border:1px solid #000;padding:5px;background:#fff}
+.distro-title{margin:0;font-size:22px}
+.distro-subtitle{margin:4px 0 0 0;font-size:12px}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border:1px solid #000;padding:7px 10px;text-align:left}
+th{font-weight:bold;text-transform:uppercase;font-size:11px;width:35%}
+.btn{display:inline-block;margin-top:8px;margin-right:8px;padding:6px 12px;border:2px solid #000;background:#fff;color:#000;text-decoration:none;font-weight:bold;font-size:12px;cursor:pointer}
+.btn:hover{background:#000;color:#fff}
+footer{border-top:2px solid #000;padding:12px 20px;text-align:center;font-size:12px}
+@media(max-width:768px){.content-column{border-right:none;border-bottom:2px solid #000}.founder-info{text-align:left}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="brand-area">
+    <a href="index.html" class="logo-wrapper" style="background:none;"><img src="9397.webp" alt="SlapDistro" class="brand-logo"></a>
+    <p class="brand-tagline">Directorio, noticias y ranking de distribuciones Linux y sistemas independientes.</p>
+  </div>
+  <div class="founder-info"><strong>Fundador:</strong> Bernard Silva<br><strong>Proyecto Principal:</strong> estrelaxOS</div>
+</header>
+<nav>
+  <div class="nav-links">
+    <a href="index.html">Inicio</a>
+    <a href="estrelaxos.html">Ficha: estrelaxOS</a>
+    <a href="debian.html">Ficha: Debian</a>
+    <a href="quantumlinux.html">Ficha: Quantum Linux</a>
+    <a href="listadeespera.html">Lista de Espera</a>
+    <a href="mailto:estrelaxossupport@gmail.com">Enviar Distro</a>
+  </div>
+</nav>
+<div class="main-layout">
+  <div class="content-column">
+    <div class="box">
+      <div class="distro-header">
+        <img src="logo.png" alt="Logo Quantum Linux" class="distro-logo">
+        <div>
+          <h1 class="distro-title">Quantum Linux 2.7</h1>
+          <p class="distro-subtitle">Sistema basado en Arch pensado para juegos y migración desde Windows.</p>
+        </div>
+      </div>
+
+      <h2 class="box-title">Resumen</h2>
+      <p><strong>Quantum Linux</strong> es una distribución gratuita y de código abierto desarrollada por <strong>Telmo</strong>. Está diseñada para ofrecer una transición sencilla desde Windows con soporte listo para videojuegos y aplicaciones móviles.</p>
+      <p>Integra herramientas propias como un centro de control unificado, compatibilidad con paquetes Android mediante Waydroid y copias de seguridad automáticas del sistema antes de actualizar.</p>
+
+      <h2 class="box-title" style="margin-top:20px;">Detalles Técnicos</h2>
+      <table>
+        <tbody>
+          <tr><th>Base</th><td>Arch Linux (actualización continua)</td></tr>
+          <tr><th>Creador</th><td>Telmo</td></tr>
+          <tr><th>Arquitectura</th><td>x86_64 (64 bits)</td></tr>
+          <tr><th>Kernel</th><td>linux-zen</td></tr>
+          <tr><th>Entorno</th><td>Quantum Shell sobre Wayfire (Wayland)</td></tr>
+          <tr><th>Paquetes</th><td>pacman, Flatpak y AUR</td></tr>
+          <tr><th>Juegos y Apps</th><td>Steam, Proton, MangoHud y Android (Waydroid)</td></tr>
+          <tr><th>Licencia</th><td>GPL-3.0</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:15px;">
+        <a class="btn" href="https://github.io" target="_blank" rel="noopener">Web Oficial &rarr;</a>
+        <a class="btn" href="index.html">&larr; Volver al Índice</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar-column">
+    <div class="box">
+      <h2 class="box-title">Datos en SlapDistro</h2>
+      <table>
+        <tbody>
+          <tr><th>Puesto</th><td><strong>#3</strong></td></tr>
+          <tr><th>HPD</th><td>1050</td></tr>
+          <tr><th>Ingreso</th><td>21/12/2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="box-title">Otras Distros</h2>
+      <ul style="padding-left:18px;margin:0;line-height:1.8;">
+        <li><a href="estrelaxos.html">estrelaxOS</a></li>
+        <li><a href="debian.html">Debian</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<footer><strong>SlapDistro</strong> &copy; 2026 — Fundado por <strong>Bernard Silva</strong> (Creador de <strong>estrelaxOS</strong>) | Contacto: <a href="mailto:estrelaxossupport@gmail.com">estrelaxossupport@gmail.com</a></footer>
+</div>
+</body>
+</html>
